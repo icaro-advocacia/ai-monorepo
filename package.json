@@ -30,13 +30,13 @@
   "license": "ISC",
   "packageManager": "pnpm@10.5.2",
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20250525.0",
-    "turbo": "^2.4.4",
-    "typescript": "^5.8.2",
-    "wrangler": "^4.40.3"
+    "@cloudflare/workers-types": "^4.20260702.1",
+    "turbo": "^2.11.17",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
-    "pino": "^9.6.0"
+    "pino": "^9.14.0"
   },
   "private": true
 }

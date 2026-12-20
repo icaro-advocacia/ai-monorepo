@@ -6,11 +6,11 @@
   "types": "index.ts",
   "private": true,
   "dependencies": {
-    "@langfuse/client": "^6.1.1",
-    "@langfuse/openai": "^6.1.1",
-    "@langfuse/otel": "^6.1.1",
-    "@langfuse/tracing": "^6.1.1",
-    "@opentelemetry/api": "^1.9.0",
+    "@langfuse/client": "^6.2.0",
+    "@langfuse/openai": "^6.2.0",
+    "@langfuse/otel": "^6.2.0",
+    "@langfuse/tracing": "^6.2.0",
+    "@opentelemetry/api": "^1.10.0",
     "@opentelemetry/context-async-hooks": "2.8.0",
     "@opentelemetry/core": "2.8.0",
     "@opentelemetry/exporter-trace-otlp-http": "0.219.0",
@@ -18,6 +18,6 @@
     "@opentelemetry/sdk-trace-base": "2.8.0"
   },
   "devDependencies": {
-    "typescript": "^5.0.0"
+    "typescript": "^5.9.3"
   }
 }
