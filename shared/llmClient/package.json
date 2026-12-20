@@ -6,9 +6,9 @@
   "types": "index.ts",
   "private": true,
   "dependencies": {
-    "openai": "^4.86.1"
+    "openai": "^4.104.0"
   },
   "devDependencies": {
-    "typescript": "^5.0.0"
+    "typescript": "^5.9.3"
   }
 }
